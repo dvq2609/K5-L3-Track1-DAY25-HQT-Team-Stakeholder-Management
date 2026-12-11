@@ -59,18 +59,9 @@ flowchart LR
 | 2 | Kỹ sư hạ tầng nội bộ · trong sáu tháng | Thuê ngoài | Thiết lập triển khai và bàn giao vận hành |
 | 3 | Cố vấn nghiệp vụ tổng hợp · trong sáu tháng | Hợp tác bán thời gian | Xác nhận trường hợp ngoại lệ khi mở rộng |
 
-## Bài 4 · Từ điểm lệch đến việc làm
+## Bài 4 · Từ tình trạng dự án đến việc làm
 
-Các điểm sau là ví dụ minh họa từ bốn người.
-
-| Khía cạnh | Điểm từng người | Trung bình | Thấp–cao | Ghi chú |
-| --- | --- | ---: | --- | --- |
-| Chất lượng AI | 3, 4, 3, 4 | 3,5 | 3–4 | Chưa đo trên báo cáo thật |
-| Tiến độ | 2, 3, 3, 4 | 3,0 | 2–4 | Còn chờ thẩm định |
-| Tinh thần team | 1, 2, 3, 4 | 2,5 | 1–4 | Thành viên đánh giá khác nhau về việc nêu vấn đề |
-| Tốc độ ra sản phẩm | 2, 3, 3, 4 | 3,0 | 2–4 | Đưa bản sửa vào môi trường thử còn chậm |
-
-Bàn tinh thần team trước vì chênh lệch 3 điểm, lớn nhất trong bảng. Hỏi tình huống cụ thể khiến thành viên ngại báo vấn đề.
+Vì trợ lý chưa được triển khai và chưa có dữ liệu vận hành, nhóm xác định các việc cần chuẩn bị trước pilot thay vì đưa ra kết quả đo chưa có.
 
 | Điều cần cải thiện | Việc trong 30 ngày | Phụ trách | Dấu hiệu hoàn thành |
 | --- | --- | --- | --- |

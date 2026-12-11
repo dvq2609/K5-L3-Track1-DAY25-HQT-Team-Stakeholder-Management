@@ -51,7 +51,7 @@ Pitch cá nhân ba câu là hoạt động trong buổi. Sản phẩm CP2 đư�
 | CP4.1 | Đánh giá bốn khía cạnh | 6 | 1 điểm cho mỗi khía cạnh có kết quả chấm từ 1–5 và điểm tổng hợp, tối đa 4. Thêm 1 điểm cho khoảng thấp–cao và 1 cho ghi chú dựa trên quan sát. |
 | CP4.2 | Chênh lệch và ưu tiên | 4 | 1 điểm chỉ ra chỗ lệch lớn nhất, 1 nêu điều rút ra từ trao đổi, 2 chọn 2–3 điều cần cải thiện gắn với hiện trạng. Ưu tiên còn chung chung được 1 trong 2 điểm ở phần chọn việc. |
 | CP4.3 | Kế hoạch 30 ngày | 5 | 1 điểm cho phạm vi 30 ngày, 1 cho việc làm cụ thể, 1 cho người phụ trách, 1 cho dấu hiệu hoàn thành và 1 cho định dạng 1 trang. |
-| CP4.4 | Năng lực và hỗ trợ | 5 | 1 điểm cho vai trò và năng lực cần nâng, 1 chọn đúng trục Technical, Business hoặc Governance, 1 có mức hiện tại và mục tiêu hay hoạt động phát triển cụ thể, 1 cho vị trí cần tuyển hoặc hỗ trợ, 1 cho lý do gắn với nhu cầu của team. |
+| CP4.4 | Năng lực và hỗ trợ | 5 | 1 điểm cho vai trò và năng lực cần nâng, 1 chọn đúng trục Technical, Business hoặc Governance, 1 có mục tiêu hoặc hoạt động phát triển cụ thể, 1 cho vị trí cần tuyển hoặc hỗ trợ, 1 cho lý do gắn với nhu cầu của team. |
 
 ## Tham gia và đóng góp
 

@@ -51,8 +51,8 @@ Hạn nộp link trên LMS theo [hướng dẫn nộp bài](SUBMISSION.md).
 **Điểm tối đa 20.** [Tiêu chí chấm CP4](RUBRIC.md#cp4--team-health--growth-plan)
 
 - **Mục tiêu:** xác định vấn đề sức khỏe team và hành động trong 30 ngày.
-- **Cần làm:** cá nhân chấm 1–5 trong 5 phút; nhóm so điểm và bàn chỗ lệch lớn nhất trong 10 phút; viết kế hoạch trong 5 phút.
+- **Cần làm:** nhóm xác định hiện trạng và các điểm cần cải thiện trong 15 phút; viết kế hoạch trong 5 phút.
 - **Sản phẩm:** [kế hoạch 1 trang](report/team/04-team-health-growth.md).
 - **Tự kiểm:** có 4 khía cạnh, 2–3 điểm cải thiện, một năng lực cần nâng và một vị trí cần tuyển hoặc hỗ trợ.
 
-Phần cá nhân có thể ghi trong [pitch cá nhân](report/working/02-pitch-ca-nhan.md) và [điểm Team Health](report/working/04-diem-ca-nhan.md). Đây là phiếu nháp; slide không yêu cầu nộp riêng. Bài tập nhỏ ở slide 16–17 thuộc phần lý thuyết và tham gia chung, không nằm trong bốn sản phẩm nộp.
+Phần pitch cá nhân có thể ghi trong hồ sơ cá nhân ở `report/working/`. Bài tập nhỏ ở slide 16–17 thuộc phần lý thuyết và tham gia chung, không nằm trong bốn sản phẩm nộp.

@@ -27,7 +27,7 @@ Ghi một câu về dự án: sản phẩm làm gì, ai dùng hằng ngày, giai
 
 **Nhóm 15 phút:** chọn một stakeholder chính, ghi mối lo và soạn pitch theo bốn ý: (1) kết luận hoặc đề xuất; (2) 2–3 lý do; (3) bằng chứng và nơi đo; (4) ai cần quyết định điều gì, trước khi nào. Chọn một phản biện có khả năng gặp và trả lời theo mối lo thực sự của người nghe. Phần pitch chính tối đa nửa trang.
 
-**Cá nhân 5 phút:** mỗi người viết pitch 3 câu cho một stakeholder khác. Dùng [phiếu nháp](../report/working/02-pitch-ca-nhan.md) hoặc ghi riêng.
+**Cá nhân 5 phút:** mỗi người viết pitch 3 câu cho một stakeholder khác trong hồ sơ cá nhân hoặc ghi riêng.
 
 **Nhóm 10 phút:** điền [RACI](../report/team/02-pitch-raci.md) 5–6 dòng, gồm việc của dự án, tạm dừng hệ thống và xin quyết định dùng chính thức. R = người thực hiện; A = người chịu trách nhiệm cuối; C = hỏi ý kiến trước; I = thông báo sau.
 
@@ -52,13 +52,11 @@ Làm theo nhóm trong [biểu mẫu](../report/team/03-ai-team.md):
 
 ## Bài 4 · Team Health & Growth Plan — 20 phút
 
-**Cá nhân 5 phút:** mỗi người chấm 1–5 cho bốn khía cạnh; có thể dùng [phiếu điểm](../report/working/04-diem-ca-nhan.md). Tham khảo câu hỏi: chất lượng AI có tốt lên? Có đúng mốc đã hứa? Mọi người có ổn và dám nói vấn đề? Từ khi sửa đến khi người dùng dùng được mất bao lâu?
-
-**Nhóm 10 phút:** so sánh điểm từng người, tính trung bình và khoảng thấp–cao cho từng khía cạnh; bàn trước chỗ lệch lớn nhất. Chọn một năng lực cần nâng cho một vai trò và một vị trí cần tuyển hoặc hỗ trợ.
+**Nhóm 15 phút:** căn cứ tình trạng dự án và bằng chứng hiện có để xác định các điểm cần cải thiện, một năng lực cần nâng cho một vai trò và một vị trí cần tuyển hoặc hỗ trợ.
 
 **Viết 5 phút:** điền [kế hoạch](../report/team/04-team-health-growth.md) 1 trang: hiện trạng, 2–3 điều cần cải thiện và việc làm trong 30 ngày. Nêu người phụ trách và dấu hiệu hoàn thành để dễ theo dõi.
 
-Áp dụng Competency Framework: đánh giá theo ba trục **Technical, Business, Governance**; L1 là AI Literate, L2 là AI Practitioner, L3 là AI Builder. Chọn một trục, vai trò, mức hiện tại và mức muốn đạt. Các khoảng thời gian trong slide là mô tả tham khảo, không phải bảo đảm đạt cấp trong 30 ngày.
+Áp dụng Competency Framework theo ba trục **Technical, Business, Governance**; L1 là AI Literate, L2 là AI Practitioner, L3 là AI Builder. Chọn một trục và vai trò cần phát triển, rồi nêu mục tiêu cùng hoạt động cụ thể. Các khoảng thời gian trong slide là mô tả tham khảo, không phải bảo đảm đạt cấp trong 30 ngày.
 
 **Ví dụ slide:** tinh thần team thấp vì hai founder bất đồng; kế hoạch là thống nhất tiêu chí dựa trên số bản trợ lý trình không phải sửa, nâng Business của PM và tìm người triển khai tại đơn vị.
 
